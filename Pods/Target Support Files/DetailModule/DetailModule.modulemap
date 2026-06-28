@@ -1,0 +1,6 @@
+framework module DetailModule {
+  umbrella header "DetailModule-umbrella.h"
+
+  export *
+  module * { export * }
+}

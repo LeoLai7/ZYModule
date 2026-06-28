@@ -1,0 +1,23 @@
+{
+  "name": "ZYCore",
+  "version": "0.1.0",
+  "summary": "组件化核心层：路由、服务注册器、协议契约、基类。",
+  "description": "ZYCore 是组件化架构的核心层，提供：\n- Router：基于 URL 的页面路由，实现跳转解耦；\n- ServiceLocator：协议→实现 的服务注册器，实现通信解耦；\n- ModuleRoute：模块间共享的路由地址常量（字符串契约）；\n- Protocols：跨模块通信的服务协议定义。\n所有业务模块都只依赖 ZYCore，彼此之间不依赖。",
+  "homepage": "https://github.com/leolai/moduleTest",
+  "license": {
+    "type": "MIT"
+  },
+  "authors": {
+    "LeoLai": "leolai@example.com"
+  },
+  "source": {
+    "git": "https://github.com/leolai/moduleTest.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "13.0"
+  },
+  "swift_versions": "5.0",
+  "source_files": "Classes/**/*.swift",
+  "swift_version": "5.0"
+}

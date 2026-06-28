@@ -1,0 +1,6 @@
+framework module ZYCore {
+  umbrella header "ZYCore-umbrella.h"
+
+  export *
+  module * { export * }
+}

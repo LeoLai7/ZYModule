@@ -1,0 +1,36 @@
+{
+  "name": "MineModule",
+  "version": "0.1.0",
+  "summary": "我的 业务组件。",
+  "description": "我的 业务组件，提供\"我的\"页面与对外服务。\n仅依赖 ZYCore（核心层），不依赖任何其他业务模块，\n通过 ZYCore 中的路由与协议与其他模块解耦通信。",
+  "homepage": "https://github.com/leolai/moduleTest",
+  "license": {
+    "type": "MIT"
+  },
+  "authors": {
+    "LeoLai": "leolai@example.com"
+  },
+  "source": {
+    "git": "https://github.com/leolai/moduleTest.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "13.0"
+  },
+  "swift_versions": "5.0",
+  "source_files": "Classes/**/*.swift",
+  "resource_bundles": {
+    "MineModule": [
+      "Assets/**/*.xcassets"
+    ]
+  },
+  "dependencies": {
+    "ZYCore": [
+
+    ],
+    "CommonTools": [
+
+    ]
+  },
+  "swift_version": "5.0"
+}

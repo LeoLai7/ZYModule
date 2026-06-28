@@ -1,0 +1,6 @@
+framework module ShoppingModule {
+  umbrella header "ShoppingModule-umbrella.h"
+
+  export *
+  module * { export * }
+}

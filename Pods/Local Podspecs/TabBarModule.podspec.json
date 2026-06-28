@@ -1,0 +1,33 @@
+{
+  "name": "TabBarModule",
+  "version": "0.1.0",
+  "summary": "TabBar 业务组件（底部导航容器）。",
+  "description": "TabBar 业务组件，提供主底部导航容器。\n仅依赖 ZYCore（核心层），不依赖任何业务模块。\n它通过 ZYCore 的路由 URL 取得首页/我的等子页面，\n因此与各业务模块彻底解耦——新增/移除 Tab 时，\n只需调整本模块内部的路由地址常量即可。",
+  "homepage": "https://github.com/leolai/moduleTest",
+  "license": {
+    "type": "MIT"
+  },
+  "authors": {
+    "LeoLai": "leolai@example.com"
+  },
+  "source": {
+    "git": "https://github.com/leolai/moduleTest.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "13.0"
+  },
+  "swift_versions": "5.0",
+  "source_files": "Classes/**/*.swift",
+  "resource_bundles": {
+    "TabBarModule": [
+      "Assets/**/*.xcassets"
+    ]
+  },
+  "dependencies": {
+    "ZYCore": [
+
+    ]
+  },
+  "swift_version": "5.0"
+}

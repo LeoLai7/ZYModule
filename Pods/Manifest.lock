@@ -1,0 +1,63 @@
+PODS:
+  - CommonTools (0.1.0):
+    - SnapKit (~> 5.6.0)
+  - DetailModule (0.1.0):
+    - CommonTools
+    - ZYCore
+  - HomeModule (0.1.0):
+    - CommonTools
+    - ZYCore
+  - MineModule (0.1.0):
+    - CommonTools
+    - ZYCore
+  - ShoppingModule (0.1.0):
+    - CommonTools
+    - ZYCore
+  - SnapKit (5.6.0)
+  - TabBarModule (0.1.0):
+    - ZYCore
+  - ZYCore (0.1.0)
+
+DEPENDENCIES:
+  - CommonTools (from `Modules/CommonTools`)
+  - DetailModule (from `Modules/DetailModule`)
+  - HomeModule (from `Modules/HomeModule`)
+  - MineModule (from `Modules/MineModule`)
+  - ShoppingModule (from `Modules/ShoppingModule`)
+  - SnapKit (~> 5.6.0)
+  - TabBarModule (from `Modules/TabBarModule`)
+  - ZYCore (from `Modules/ZYCore`)
+
+SPEC REPOS:
+  https://github.com/CocoaPods/Specs.git:
+    - SnapKit
+
+EXTERNAL SOURCES:
+  CommonTools:
+    :path: Modules/CommonTools
+  DetailModule:
+    :path: Modules/DetailModule
+  HomeModule:
+    :path: Modules/HomeModule
+  MineModule:
+    :path: Modules/MineModule
+  ShoppingModule:
+    :path: Modules/ShoppingModule
+  TabBarModule:
+    :path: Modules/TabBarModule
+  ZYCore:
+    :path: Modules/ZYCore
+
+SPEC CHECKSUMS:
+  CommonTools: 09bb3f53c20d7f7b4fd6ee8254994b3981280cb9
+  DetailModule: 53a4c4a3435fb05cbf6be8a4b17fdbdd456a98a1
+  HomeModule: 896a5a351fc7291555719ebba236e0ceca7b0209
+  MineModule: c6d2e5de1c9d2a2a878eafc7f133d28b02786bc2
+  ShoppingModule: 6fae6e9a3bdc7876776d0116c88f15b1d727be66
+  SnapKit: e01d52ebb8ddbc333eefe2132acf85c8227d9c25
+  TabBarModule: 59af37bc4eea68f5cf10c769c5d7310cece7b613
+  ZYCore: bcaf644922642bf0cadea261e782516a49576242
+
+PODFILE CHECKSUM: d02631bfaebc0c4fe906fd0c0e1d508f78d1e970
+
+COCOAPODS: 1.16.2

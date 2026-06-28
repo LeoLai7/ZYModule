@@ -1,0 +1,2857 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		46EB2E00000730 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 46EB2E00000720 /* Foundation.framework */; };
+		46EB2E00000740 /* BaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000140 /* BaseViewController.swift */; };
+		46EB2E00000750 /* UIColor+ZY.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000150 /* UIColor+ZY.swift */; };
+		46EB2E00000760 /* UIView+ZY.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000160 /* UIView+ZY.swift */; };
+		46EB2E00000770 /* ZYImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000170 /* ZYImage.swift */; };
+		46EB2E00000780 /* ZYLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000180 /* ZYLog.swift */; };
+		46EB2E00000790 /* ZYNavigationBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000190 /* ZYNavigationBar.swift */; };
+		46EB2E000007A0 /* ZYScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000001A0 /* ZYScreen.swift */; };
+		46EB2E000007B0 /* ZYTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000001B0 /* ZYTheme.swift */; };
+		46EB2E00000810 /* CommonTools-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 46EB2E00000800 /* CommonTools-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		46EB2E00000850 /* CommonTools-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000840 /* CommonTools-dummy.m */; };
+		46EB2E000008F0 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 46EB2E00000720 /* Foundation.framework */; };
+		46EB2E00000900 /* DetailModuleEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000001C0 /* DetailModuleEntry.swift */; };
+		46EB2E00000910 /* DetailServiceImp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000001D0 /* DetailServiceImp.swift */; };
+		46EB2E00000920 /* DetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000001E0 /* DetailViewController.swift */; };
+		46EB2E00000980 /* DetailModule-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 46EB2E00000970 /* DetailModule-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		46EB2E000009C0 /* DetailModule-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000009B0 /* DetailModule-dummy.m */; };
+		46EB2E00000A60 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 46EB2E00000720 /* Foundation.framework */; };
+		46EB2E00000AF0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000560 /* Assets.xcassets */; };
+		46EB2E00000B20 /* HomeModuleEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000001F0 /* HomeModuleEntry.swift */; };
+		46EB2E00000B30 /* HomeServiceImp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000200 /* HomeServiceImp.swift */; };
+		46EB2E00000B40 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000210 /* HomeViewController.swift */; };
+		46EB2E00000B90 /* HomeModule-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 46EB2E00000B80 /* HomeModule-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		46EB2E00000BD0 /* HomeModule-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000BC0 /* HomeModule-dummy.m */; };
+		46EB2E00000C70 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 46EB2E00000720 /* Foundation.framework */; };
+		46EB2E00000D00 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000570 /* Assets.xcassets */; };
+		46EB2E00000D30 /* MineModuleEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000220 /* MineModuleEntry.swift */; };
+		46EB2E00000D40 /* MineServiceImp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000230 /* MineServiceImp.swift */; };
+		46EB2E00000D50 /* MineViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000240 /* MineViewController.swift */; };
+		46EB2E00000DA0 /* MineModule-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 46EB2E00000D90 /* MineModule-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		46EB2E00000DE0 /* MineModule-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000DD0 /* MineModule-dummy.m */; };
+		46EB2E00000E80 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 46EB2E00000720 /* Foundation.framework */; };
+		46EB2E00000F10 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000580 /* Assets.xcassets */; };
+		46EB2E00000F40 /* ShoppingModuleEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000250 /* ShoppingModuleEntry.swift */; };
+		46EB2E00000F50 /* ShoppingServiceImp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000260 /* ShoppingServiceImp.swift */; };
+		46EB2E00000F60 /* ShoppingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000270 /* ShoppingViewController.swift */; };
+		46EB2E00000FB0 /* ShoppingModule-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 46EB2E00000FA0 /* ShoppingModule-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		46EB2E00000FF0 /* ShoppingModule-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000FE0 /* ShoppingModule-dummy.m */; };
+		46EB2E00001090 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 46EB2E00000720 /* Foundation.framework */; };
+		46EB2E000010A0 /* Constraint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000280 /* Constraint.swift */; };
+		46EB2E000010B0 /* ConstraintAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000290 /* ConstraintAttributes.swift */; };
+		46EB2E000010C0 /* ConstraintConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000002A0 /* ConstraintConfig.swift */; };
+		46EB2E000010D0 /* ConstraintConstantTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000002B0 /* ConstraintConstantTarget.swift */; };
+		46EB2E000010E0 /* ConstraintDescription.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000002C0 /* ConstraintDescription.swift */; };
+		46EB2E000010F0 /* ConstraintDirectionalInsets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000002D0 /* ConstraintDirectionalInsets.swift */; };
+		46EB2E00001100 /* ConstraintDirectionalInsetTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000002E0 /* ConstraintDirectionalInsetTarget.swift */; };
+		46EB2E00001110 /* ConstraintDSL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000002F0 /* ConstraintDSL.swift */; };
+		46EB2E00001120 /* ConstraintInsets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000300 /* ConstraintInsets.swift */; };
+		46EB2E00001130 /* ConstraintInsetTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000310 /* ConstraintInsetTarget.swift */; };
+		46EB2E00001140 /* ConstraintItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000320 /* ConstraintItem.swift */; };
+		46EB2E00001150 /* ConstraintLayoutGuide+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000330 /* ConstraintLayoutGuide+Extensions.swift */; };
+		46EB2E00001160 /* ConstraintLayoutGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000340 /* ConstraintLayoutGuide.swift */; };
+		46EB2E00001170 /* ConstraintLayoutGuideDSL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000350 /* ConstraintLayoutGuideDSL.swift */; };
+		46EB2E00001180 /* ConstraintLayoutSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000360 /* ConstraintLayoutSupport.swift */; };
+		46EB2E00001190 /* ConstraintLayoutSupportDSL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000370 /* ConstraintLayoutSupportDSL.swift */; };
+		46EB2E000011A0 /* ConstraintMaker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000380 /* ConstraintMaker.swift */; };
+		46EB2E000011B0 /* ConstraintMakerEditable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000390 /* ConstraintMakerEditable.swift */; };
+		46EB2E000011C0 /* ConstraintMakerExtendable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000003A0 /* ConstraintMakerExtendable.swift */; };
+		46EB2E000011D0 /* ConstraintMakerFinalizable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000003B0 /* ConstraintMakerFinalizable.swift */; };
+		46EB2E000011E0 /* ConstraintMakerPrioritizable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000003C0 /* ConstraintMakerPrioritizable.swift */; };
+		46EB2E000011F0 /* ConstraintMakerRelatable+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000003D0 /* ConstraintMakerRelatable+Extensions.swift */; };
+		46EB2E00001200 /* ConstraintMakerRelatable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000003E0 /* ConstraintMakerRelatable.swift */; };
+		46EB2E00001210 /* ConstraintMultiplierTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000003F0 /* ConstraintMultiplierTarget.swift */; };
+		46EB2E00001220 /* ConstraintOffsetTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000400 /* ConstraintOffsetTarget.swift */; };
+		46EB2E00001230 /* ConstraintPriority.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000410 /* ConstraintPriority.swift */; };
+		46EB2E00001240 /* ConstraintPriorityTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000420 /* ConstraintPriorityTarget.swift */; };
+		46EB2E00001250 /* ConstraintRelatableTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000430 /* ConstraintRelatableTarget.swift */; };
+		46EB2E00001260 /* ConstraintRelation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000440 /* ConstraintRelation.swift */; };
+		46EB2E00001270 /* ConstraintView+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000450 /* ConstraintView+Extensions.swift */; };
+		46EB2E00001280 /* ConstraintView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000460 /* ConstraintView.swift */; };
+		46EB2E00001290 /* ConstraintViewDSL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000470 /* ConstraintViewDSL.swift */; };
+		46EB2E000012A0 /* Debugging.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000480 /* Debugging.swift */; };
+		46EB2E000012B0 /* LayoutConstraint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000490 /* LayoutConstraint.swift */; };
+		46EB2E000012C0 /* LayoutConstraintItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000004A0 /* LayoutConstraintItem.swift */; };
+		46EB2E000012D0 /* Typealiases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000004B0 /* Typealiases.swift */; };
+		46EB2E000012E0 /* UILayoutSupport+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000004C0 /* UILayoutSupport+Extensions.swift */; };
+		46EB2E00001340 /* SnapKit-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 46EB2E00001330 /* SnapKit-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		46EB2E00001380 /* SnapKit-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00001370 /* SnapKit-dummy.m */; };
+		46EB2E00001420 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 46EB2E00000720 /* Foundation.framework */; };
+		46EB2E000014B0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000590 /* Assets.xcassets */; };
+		46EB2E000014E0 /* MainTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000004D0 /* MainTabBarController.swift */; };
+		46EB2E000014F0 /* TabBarModuleEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000004E0 /* TabBarModuleEntry.swift */; };
+		46EB2E00001500 /* TabBarServiceImp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E000004F0 /* TabBarServiceImp.swift */; };
+		46EB2E00001550 /* TabBarModule-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 46EB2E00001540 /* TabBarModule-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		46EB2E00001590 /* TabBarModule-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00001580 /* TabBarModule-dummy.m */; };
+		46EB2E00001630 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 46EB2E00000720 /* Foundation.framework */; };
+		46EB2E00001640 /* ZYCallback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000500 /* ZYCallback.swift */; };
+		46EB2E00001650 /* ZYEventBus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000510 /* ZYEventBus.swift */; };
+		46EB2E00001660 /* ZYModuleRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000520 /* ZYModuleRoute.swift */; };
+		46EB2E00001670 /* ZYProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000530 /* ZYProtocols.swift */; };
+		46EB2E00001680 /* ZYRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000540 /* ZYRouter.swift */; };
+		46EB2E00001690 /* ZYServiceLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00000550 /* ZYServiceLocator.swift */; };
+		46EB2E000016F0 /* ZYCore-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 46EB2E000016E0 /* ZYCore-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		46EB2E00001730 /* ZYCore-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00001720 /* ZYCore-dummy.m */; };
+		46EB2E000017D0 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 46EB2E00000720 /* Foundation.framework */; };
+		46EB2E00001840 /* Pods-ZYModule-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 46EB2E00001830 /* Pods-ZYModule-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		46EB2E00001890 /* Pods-ZYModule-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 46EB2E00001880 /* Pods-ZYModule-dummy.m */; };
+		46EB2E00001A20 /* HomeModule-HomeModule in Resources */ = {isa = PBXBuildFile; fileRef = 78BF8284F9BDA14167F9B14C483F2472 /* HomeModule-HomeModule */; };
+		46EB2E00001A90 /* MineModule-MineModule in Resources */ = {isa = PBXBuildFile; fileRef = D07F3F711E3A12F9331FB5777DC9E0EC /* MineModule-MineModule */; };
+		46EB2E00001B00 /* ShoppingModule-ShoppingModule in Resources */ = {isa = PBXBuildFile; fileRef = 46DC4CC0AF0DCAABB6AB1168208D0F86 /* ShoppingModule-ShoppingModule */; };
+		46EB2E00001B70 /* TabBarModule-TabBarModule in Resources */ = {isa = PBXBuildFile; fileRef = C82296D300BA119654713FF05F1186EF /* TabBarModule-TabBarModule */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		46EB2E000018A0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FC35182F040039B1E7AAE9F043C6F14C;
+			remoteInfo = CommonTools;
+		};
+		46EB2E000018C0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3156339E6C80246E4770C7FC9453727E;
+			remoteInfo = DetailModule;
+		};
+		46EB2E000018E0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 765490708A4D0F5F3050BB159ACC8C43;
+			remoteInfo = HomeModule;
+		};
+		46EB2E00001900 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 78084D3D002719EFA61A01F954F0A715;
+			remoteInfo = MineModule;
+		};
+		46EB2E00001920 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 86FD99122D4D77ED56C995EDC05FA54F;
+			remoteInfo = ShoppingModule;
+		};
+		46EB2E00001940 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 19622742EBA51E823D6DAE3F8CDBFAD4;
+			remoteInfo = SnapKit;
+		};
+		46EB2E00001960 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2999C9F90C87424C5F77E0630BDCE21A;
+			remoteInfo = TabBarModule;
+		};
+		46EB2E00001980 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 87441E60D5811368F4CA2D9297B54C3B;
+			remoteInfo = ZYCore;
+		};
+		46EB2E000019A0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 19622742EBA51E823D6DAE3F8CDBFAD4;
+			remoteInfo = SnapKit;
+		};
+		46EB2E000019C0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 87441E60D5811368F4CA2D9297B54C3B;
+			remoteInfo = ZYCore;
+		};
+		46EB2E000019E0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FC35182F040039B1E7AAE9F043C6F14C;
+			remoteInfo = CommonTools;
+		};
+		46EB2E00001A00 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 99C59797E713A38A712C5FD54F14DD14;
+			remoteInfo = "HomeModule-HomeModule";
+		};
+		46EB2E00001A30 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 87441E60D5811368F4CA2D9297B54C3B;
+			remoteInfo = ZYCore;
+		};
+		46EB2E00001A50 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FC35182F040039B1E7AAE9F043C6F14C;
+			remoteInfo = CommonTools;
+		};
+		46EB2E00001A70 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8C2D222D0ECA0D3F1A48F4448070D04F;
+			remoteInfo = "MineModule-MineModule";
+		};
+		46EB2E00001AA0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 87441E60D5811368F4CA2D9297B54C3B;
+			remoteInfo = ZYCore;
+		};
+		46EB2E00001AC0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FC35182F040039B1E7AAE9F043C6F14C;
+			remoteInfo = CommonTools;
+		};
+		46EB2E00001AE0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8FECE641575B5B82151885C03EE43094;
+			remoteInfo = "ShoppingModule-ShoppingModule";
+		};
+		46EB2E00001B10 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 87441E60D5811368F4CA2D9297B54C3B;
+			remoteInfo = ZYCore;
+		};
+		46EB2E00001B30 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FC35182F040039B1E7AAE9F043C6F14C;
+			remoteInfo = CommonTools;
+		};
+		46EB2E00001B50 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 582270DC73CBE7A2FC22D62FBB377940;
+			remoteInfo = "TabBarModule-TabBarModule";
+		};
+		46EB2E00001B80 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46EB2E00000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 87441E60D5811368F4CA2D9297B54C3B;
+			remoteInfo = ZYCore;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		17158177737B08B8B5E9635407818DC1 /* CommonTools */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = CommonTools; path = CommonTools.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		374E1B324AD94B35E75100AD4143A7EC /* ZYCore */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = ZYCore; path = ZYCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		40ACA0BDD337701503C30459A2CB1F73 /* MineModule */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MineModule; path = MineModule.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		46D090DD57846BCFBB799965BA7D9686 /* TabBarModule */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = TabBarModule; path = TabBarModule.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		46DC4CC0AF0DCAABB6AB1168208D0F86 /* ShoppingModule-ShoppingModule */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "ShoppingModule-ShoppingModule"; path = ShoppingModule.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		46EB2E00000130 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		46EB2E00000140 /* BaseViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BaseViewController.swift; path = Classes/BaseViewController.swift; sourceTree = "<group>"; };
+		46EB2E00000150 /* UIColor+ZY.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "UIColor+ZY.swift"; path = "Classes/UIColor+ZY.swift"; sourceTree = "<group>"; };
+		46EB2E00000160 /* UIView+ZY.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "UIView+ZY.swift"; path = "Classes/UIView+ZY.swift"; sourceTree = "<group>"; };
+		46EB2E00000170 /* ZYImage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ZYImage.swift; path = Classes/ZYImage.swift; sourceTree = "<group>"; };
+		46EB2E00000180 /* ZYLog.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ZYLog.swift; path = Classes/ZYLog.swift; sourceTree = "<group>"; };
+		46EB2E00000190 /* ZYNavigationBar.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ZYNavigationBar.swift; path = Classes/ZYNavigationBar.swift; sourceTree = "<group>"; };
+		46EB2E000001A0 /* ZYScreen.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ZYScreen.swift; path = Classes/ZYScreen.swift; sourceTree = "<group>"; };
+		46EB2E000001B0 /* ZYTheme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ZYTheme.swift; path = Classes/ZYTheme.swift; sourceTree = "<group>"; };
+		46EB2E000001C0 /* DetailModuleEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DetailModuleEntry.swift; path = Classes/DetailModuleEntry.swift; sourceTree = "<group>"; };
+		46EB2E000001D0 /* DetailServiceImp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DetailServiceImp.swift; path = Classes/DetailServiceImp.swift; sourceTree = "<group>"; };
+		46EB2E000001E0 /* DetailViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DetailViewController.swift; path = Classes/DetailViewController.swift; sourceTree = "<group>"; };
+		46EB2E000001F0 /* HomeModuleEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HomeModuleEntry.swift; path = Classes/HomeModuleEntry.swift; sourceTree = "<group>"; };
+		46EB2E00000200 /* HomeServiceImp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HomeServiceImp.swift; path = Classes/HomeServiceImp.swift; sourceTree = "<group>"; };
+		46EB2E00000210 /* HomeViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HomeViewController.swift; path = Classes/HomeViewController.swift; sourceTree = "<group>"; };
+		46EB2E00000220 /* MineModuleEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MineModuleEntry.swift; path = Classes/MineModuleEntry.swift; sourceTree = "<group>"; };
+		46EB2E00000230 /* MineServiceImp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MineServiceImp.swift; path = Classes/MineServiceImp.swift; sourceTree = "<group>"; };
+		46EB2E00000240 /* MineViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MineViewController.swift; path = Classes/MineViewController.swift; sourceTree = "<group>"; };
+		46EB2E00000250 /* ShoppingModuleEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ShoppingModuleEntry.swift; path = Classes/ShoppingModuleEntry.swift; sourceTree = "<group>"; };
+		46EB2E00000260 /* ShoppingServiceImp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ShoppingServiceImp.swift; path = Classes/ShoppingServiceImp.swift; sourceTree = "<group>"; };
+		46EB2E00000270 /* ShoppingViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ShoppingViewController.swift; path = Classes/ShoppingViewController.swift; sourceTree = "<group>"; };
+		46EB2E00000280 /* Constraint.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Constraint.swift; path = Sources/Constraint.swift; sourceTree = "<group>"; };
+		46EB2E00000290 /* ConstraintAttributes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintAttributes.swift; path = Sources/ConstraintAttributes.swift; sourceTree = "<group>"; };
+		46EB2E000002A0 /* ConstraintConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintConfig.swift; path = Sources/ConstraintConfig.swift; sourceTree = "<group>"; };
+		46EB2E000002B0 /* ConstraintConstantTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintConstantTarget.swift; path = Sources/ConstraintConstantTarget.swift; sourceTree = "<group>"; };
+		46EB2E000002C0 /* ConstraintDescription.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintDescription.swift; path = Sources/ConstraintDescription.swift; sourceTree = "<group>"; };
+		46EB2E000002D0 /* ConstraintDirectionalInsets.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintDirectionalInsets.swift; path = Sources/ConstraintDirectionalInsets.swift; sourceTree = "<group>"; };
+		46EB2E000002E0 /* ConstraintDirectionalInsetTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintDirectionalInsetTarget.swift; path = Sources/ConstraintDirectionalInsetTarget.swift; sourceTree = "<group>"; };
+		46EB2E000002F0 /* ConstraintDSL.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintDSL.swift; path = Sources/ConstraintDSL.swift; sourceTree = "<group>"; };
+		46EB2E00000300 /* ConstraintInsets.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintInsets.swift; path = Sources/ConstraintInsets.swift; sourceTree = "<group>"; };
+		46EB2E00000310 /* ConstraintInsetTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintInsetTarget.swift; path = Sources/ConstraintInsetTarget.swift; sourceTree = "<group>"; };
+		46EB2E00000320 /* ConstraintItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintItem.swift; path = Sources/ConstraintItem.swift; sourceTree = "<group>"; };
+		46EB2E00000330 /* ConstraintLayoutGuide+Extensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "ConstraintLayoutGuide+Extensions.swift"; path = "Sources/ConstraintLayoutGuide+Extensions.swift"; sourceTree = "<group>"; };
+		46EB2E00000340 /* ConstraintLayoutGuide.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintLayoutGuide.swift; path = Sources/ConstraintLayoutGuide.swift; sourceTree = "<group>"; };
+		46EB2E00000350 /* ConstraintLayoutGuideDSL.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintLayoutGuideDSL.swift; path = Sources/ConstraintLayoutGuideDSL.swift; sourceTree = "<group>"; };
+		46EB2E00000360 /* ConstraintLayoutSupport.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintLayoutSupport.swift; path = Sources/ConstraintLayoutSupport.swift; sourceTree = "<group>"; };
+		46EB2E00000370 /* ConstraintLayoutSupportDSL.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintLayoutSupportDSL.swift; path = Sources/ConstraintLayoutSupportDSL.swift; sourceTree = "<group>"; };
+		46EB2E00000380 /* ConstraintMaker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMaker.swift; path = Sources/ConstraintMaker.swift; sourceTree = "<group>"; };
+		46EB2E00000390 /* ConstraintMakerEditable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMakerEditable.swift; path = Sources/ConstraintMakerEditable.swift; sourceTree = "<group>"; };
+		46EB2E000003A0 /* ConstraintMakerExtendable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMakerExtendable.swift; path = Sources/ConstraintMakerExtendable.swift; sourceTree = "<group>"; };
+		46EB2E000003B0 /* ConstraintMakerFinalizable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMakerFinalizable.swift; path = Sources/ConstraintMakerFinalizable.swift; sourceTree = "<group>"; };
+		46EB2E000003C0 /* ConstraintMakerPrioritizable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMakerPrioritizable.swift; path = Sources/ConstraintMakerPrioritizable.swift; sourceTree = "<group>"; };
+		46EB2E000003D0 /* ConstraintMakerRelatable+Extensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "ConstraintMakerRelatable+Extensions.swift"; path = "Sources/ConstraintMakerRelatable+Extensions.swift"; sourceTree = "<group>"; };
+		46EB2E000003E0 /* ConstraintMakerRelatable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMakerRelatable.swift; path = Sources/ConstraintMakerRelatable.swift; sourceTree = "<group>"; };
+		46EB2E000003F0 /* ConstraintMultiplierTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMultiplierTarget.swift; path = Sources/ConstraintMultiplierTarget.swift; sourceTree = "<group>"; };
+		46EB2E00000400 /* ConstraintOffsetTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintOffsetTarget.swift; path = Sources/ConstraintOffsetTarget.swift; sourceTree = "<group>"; };
+		46EB2E00000410 /* ConstraintPriority.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintPriority.swift; path = Sources/ConstraintPriority.swift; sourceTree = "<group>"; };
+		46EB2E00000420 /* ConstraintPriorityTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintPriorityTarget.swift; path = Sources/ConstraintPriorityTarget.swift; sourceTree = "<group>"; };
+		46EB2E00000430 /* ConstraintRelatableTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintRelatableTarget.swift; path = Sources/ConstraintRelatableTarget.swift; sourceTree = "<group>"; };
+		46EB2E00000440 /* ConstraintRelation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintRelation.swift; path = Sources/ConstraintRelation.swift; sourceTree = "<group>"; };
+		46EB2E00000450 /* ConstraintView+Extensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "ConstraintView+Extensions.swift"; path = "Sources/ConstraintView+Extensions.swift"; sourceTree = "<group>"; };
+		46EB2E00000460 /* ConstraintView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintView.swift; path = Sources/ConstraintView.swift; sourceTree = "<group>"; };
+		46EB2E00000470 /* ConstraintViewDSL.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintViewDSL.swift; path = Sources/ConstraintViewDSL.swift; sourceTree = "<group>"; };
+		46EB2E00000480 /* Debugging.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Debugging.swift; path = Sources/Debugging.swift; sourceTree = "<group>"; };
+		46EB2E00000490 /* LayoutConstraint.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LayoutConstraint.swift; path = Sources/LayoutConstraint.swift; sourceTree = "<group>"; };
+		46EB2E000004A0 /* LayoutConstraintItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LayoutConstraintItem.swift; path = Sources/LayoutConstraintItem.swift; sourceTree = "<group>"; };
+		46EB2E000004B0 /* Typealiases.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Typealiases.swift; path = Sources/Typealiases.swift; sourceTree = "<group>"; };
+		46EB2E000004C0 /* UILayoutSupport+Extensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "UILayoutSupport+Extensions.swift"; path = "Sources/UILayoutSupport+Extensions.swift"; sourceTree = "<group>"; };
+		46EB2E000004D0 /* MainTabBarController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MainTabBarController.swift; path = Classes/MainTabBarController.swift; sourceTree = "<group>"; };
+		46EB2E000004E0 /* TabBarModuleEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TabBarModuleEntry.swift; path = Classes/TabBarModuleEntry.swift; sourceTree = "<group>"; };
+		46EB2E000004F0 /* TabBarServiceImp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TabBarServiceImp.swift; path = Classes/TabBarServiceImp.swift; sourceTree = "<group>"; };
+		46EB2E00000500 /* ZYCallback.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ZYCallback.swift; path = Classes/ZYCallback.swift; sourceTree = "<group>"; };
+		46EB2E00000510 /* ZYEventBus.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ZYEventBus.swift; path = Classes/ZYEventBus.swift; sourceTree = "<group>"; };
+		46EB2E00000520 /* ZYModuleRoute.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ZYModuleRoute.swift; path = Classes/ZYModuleRoute.swift; sourceTree = "<group>"; };
+		46EB2E00000530 /* ZYProtocols.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ZYProtocols.swift; path = Classes/ZYProtocols.swift; sourceTree = "<group>"; };
+		46EB2E00000540 /* ZYRouter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ZYRouter.swift; path = Classes/ZYRouter.swift; sourceTree = "<group>"; };
+		46EB2E00000550 /* ZYServiceLocator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ZYServiceLocator.swift; path = Classes/ZYServiceLocator.swift; sourceTree = "<group>"; };
+		46EB2E00000560 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets/Assets.xcassets; sourceTree = "<group>"; };
+		46EB2E00000570 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets/Assets.xcassets; sourceTree = "<group>"; };
+		46EB2E00000580 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets/Assets.xcassets; sourceTree = "<group>"; };
+		46EB2E00000590 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets/Assets.xcassets; sourceTree = "<group>"; };
+		46EB2E000005B0 /* CommonTools.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = CommonTools.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		46EB2E000005D0 /* DetailModule.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = DetailModule.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		46EB2E000005F0 /* HomeModule.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = HomeModule.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		46EB2E00000610 /* MineModule.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = MineModule.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		46EB2E00000630 /* ShoppingModule.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = ShoppingModule.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		46EB2E00000650 /* TabBarModule.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = TabBarModule.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		46EB2E00000670 /* ZYCore.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = ZYCore.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		46EB2E00000720 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		46EB2E000007D0 /* CommonTools.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CommonTools.debug.xcconfig; sourceTree = "<group>"; };
+		46EB2E000007E0 /* CommonTools.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CommonTools.release.xcconfig; sourceTree = "<group>"; };
+		46EB2E000007F0 /* CommonTools.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = CommonTools.modulemap; sourceTree = "<group>"; };
+		46EB2E00000800 /* CommonTools-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CommonTools-umbrella.h"; sourceTree = "<group>"; };
+		46EB2E00000820 /* CommonTools-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "CommonTools-Info.plist"; sourceTree = "<group>"; };
+		46EB2E00000830 /* CommonTools-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CommonTools-prefix.pch"; sourceTree = "<group>"; };
+		46EB2E00000840 /* CommonTools-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "CommonTools-dummy.m"; sourceTree = "<group>"; };
+		46EB2E00000940 /* DetailModule.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = DetailModule.debug.xcconfig; sourceTree = "<group>"; };
+		46EB2E00000950 /* DetailModule.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = DetailModule.release.xcconfig; sourceTree = "<group>"; };
+		46EB2E00000960 /* DetailModule.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = DetailModule.modulemap; sourceTree = "<group>"; };
+		46EB2E00000970 /* DetailModule-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "DetailModule-umbrella.h"; sourceTree = "<group>"; };
+		46EB2E00000990 /* DetailModule-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "DetailModule-Info.plist"; sourceTree = "<group>"; };
+		46EB2E000009A0 /* DetailModule-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "DetailModule-prefix.pch"; sourceTree = "<group>"; };
+		46EB2E000009B0 /* DetailModule-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "DetailModule-dummy.m"; sourceTree = "<group>"; };
+		46EB2E00000B10 /* ResourceBundle-HomeModule-HomeModule-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-HomeModule-HomeModule-Info.plist"; sourceTree = "<group>"; };
+		46EB2E00000B50 /* HomeModule.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HomeModule.debug.xcconfig; sourceTree = "<group>"; };
+		46EB2E00000B60 /* HomeModule.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HomeModule.release.xcconfig; sourceTree = "<group>"; };
+		46EB2E00000B70 /* HomeModule.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = HomeModule.modulemap; sourceTree = "<group>"; };
+		46EB2E00000B80 /* HomeModule-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "HomeModule-umbrella.h"; sourceTree = "<group>"; };
+		46EB2E00000BA0 /* HomeModule-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "HomeModule-Info.plist"; sourceTree = "<group>"; };
+		46EB2E00000BB0 /* HomeModule-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "HomeModule-prefix.pch"; sourceTree = "<group>"; };
+		46EB2E00000BC0 /* HomeModule-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "HomeModule-dummy.m"; sourceTree = "<group>"; };
+		46EB2E00000D20 /* ResourceBundle-MineModule-MineModule-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-MineModule-MineModule-Info.plist"; sourceTree = "<group>"; };
+		46EB2E00000D60 /* MineModule.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MineModule.debug.xcconfig; sourceTree = "<group>"; };
+		46EB2E00000D70 /* MineModule.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MineModule.release.xcconfig; sourceTree = "<group>"; };
+		46EB2E00000D80 /* MineModule.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = MineModule.modulemap; sourceTree = "<group>"; };
+		46EB2E00000D90 /* MineModule-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MineModule-umbrella.h"; sourceTree = "<group>"; };
+		46EB2E00000DB0 /* MineModule-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MineModule-Info.plist"; sourceTree = "<group>"; };
+		46EB2E00000DC0 /* MineModule-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MineModule-prefix.pch"; sourceTree = "<group>"; };
+		46EB2E00000DD0 /* MineModule-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MineModule-dummy.m"; sourceTree = "<group>"; };
+		46EB2E00000F30 /* ResourceBundle-ShoppingModule-ShoppingModule-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-ShoppingModule-ShoppingModule-Info.plist"; sourceTree = "<group>"; };
+		46EB2E00000F70 /* ShoppingModule.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = ShoppingModule.debug.xcconfig; sourceTree = "<group>"; };
+		46EB2E00000F80 /* ShoppingModule.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = ShoppingModule.release.xcconfig; sourceTree = "<group>"; };
+		46EB2E00000F90 /* ShoppingModule.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = ShoppingModule.modulemap; sourceTree = "<group>"; };
+		46EB2E00000FA0 /* ShoppingModule-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "ShoppingModule-umbrella.h"; sourceTree = "<group>"; };
+		46EB2E00000FC0 /* ShoppingModule-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ShoppingModule-Info.plist"; sourceTree = "<group>"; };
+		46EB2E00000FD0 /* ShoppingModule-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "ShoppingModule-prefix.pch"; sourceTree = "<group>"; };
+		46EB2E00000FE0 /* ShoppingModule-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "ShoppingModule-dummy.m"; sourceTree = "<group>"; };
+		46EB2E00001300 /* SnapKit.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SnapKit.debug.xcconfig; sourceTree = "<group>"; };
+		46EB2E00001310 /* SnapKit.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SnapKit.release.xcconfig; sourceTree = "<group>"; };
+		46EB2E00001320 /* SnapKit.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SnapKit.modulemap; sourceTree = "<group>"; };
+		46EB2E00001330 /* SnapKit-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SnapKit-umbrella.h"; sourceTree = "<group>"; };
+		46EB2E00001350 /* SnapKit-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "SnapKit-Info.plist"; sourceTree = "<group>"; };
+		46EB2E00001360 /* SnapKit-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SnapKit-prefix.pch"; sourceTree = "<group>"; };
+		46EB2E00001370 /* SnapKit-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SnapKit-dummy.m"; sourceTree = "<group>"; };
+		46EB2E000014D0 /* ResourceBundle-TabBarModule-TabBarModule-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-TabBarModule-TabBarModule-Info.plist"; sourceTree = "<group>"; };
+		46EB2E00001510 /* TabBarModule.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = TabBarModule.debug.xcconfig; sourceTree = "<group>"; };
+		46EB2E00001520 /* TabBarModule.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = TabBarModule.release.xcconfig; sourceTree = "<group>"; };
+		46EB2E00001530 /* TabBarModule.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = TabBarModule.modulemap; sourceTree = "<group>"; };
+		46EB2E00001540 /* TabBarModule-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "TabBarModule-umbrella.h"; sourceTree = "<group>"; };
+		46EB2E00001560 /* TabBarModule-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "TabBarModule-Info.plist"; sourceTree = "<group>"; };
+		46EB2E00001570 /* TabBarModule-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "TabBarModule-prefix.pch"; sourceTree = "<group>"; };
+		46EB2E00001580 /* TabBarModule-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "TabBarModule-dummy.m"; sourceTree = "<group>"; };
+		46EB2E000016B0 /* ZYCore.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = ZYCore.debug.xcconfig; sourceTree = "<group>"; };
+		46EB2E000016C0 /* ZYCore.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = ZYCore.release.xcconfig; sourceTree = "<group>"; };
+		46EB2E000016D0 /* ZYCore.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = ZYCore.modulemap; sourceTree = "<group>"; };
+		46EB2E000016E0 /* ZYCore-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "ZYCore-umbrella.h"; sourceTree = "<group>"; };
+		46EB2E00001700 /* ZYCore-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ZYCore-Info.plist"; sourceTree = "<group>"; };
+		46EB2E00001710 /* ZYCore-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "ZYCore-prefix.pch"; sourceTree = "<group>"; };
+		46EB2E00001720 /* ZYCore-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "ZYCore-dummy.m"; sourceTree = "<group>"; };
+		46EB2E000017F0 /* Pods-ZYModule.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-ZYModule.release.xcconfig"; sourceTree = "<group>"; };
+		46EB2E00001800 /* Pods-ZYModule.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-ZYModule.debug.xcconfig"; sourceTree = "<group>"; };
+		46EB2E00001810 /* Pods-ZYModule-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-ZYModule-Info.plist"; sourceTree = "<group>"; };
+		46EB2E00001820 /* Pods-ZYModule.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-ZYModule.modulemap"; sourceTree = "<group>"; };
+		46EB2E00001830 /* Pods-ZYModule-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-ZYModule-umbrella.h"; sourceTree = "<group>"; };
+		46EB2E00001850 /* Pods-ZYModule-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-ZYModule-frameworks.sh"; sourceTree = "<group>"; };
+		46EB2E00001860 /* Pods-ZYModule-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-ZYModule-acknowledgements.plist"; sourceTree = "<group>"; };
+		46EB2E00001870 /* Pods-ZYModule-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-ZYModule-acknowledgements.markdown"; sourceTree = "<group>"; };
+		46EB2E00001880 /* Pods-ZYModule-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-ZYModule-dummy.m"; sourceTree = "<group>"; };
+		605436C880E4F441046ABFCBF0DD4AC4 /* Pods-ZYModule */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-ZYModule"; path = Pods_ZYModule.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		78BF8284F9BDA14167F9B14C483F2472 /* HomeModule-HomeModule */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "HomeModule-HomeModule"; path = HomeModule.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		7F979E940A42B5D83457514198E2780F /* HomeModule */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = HomeModule; path = HomeModule.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		8E8B2FCED3E4874FFF76D34A38520FA9 /* DetailModule */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = DetailModule; path = DetailModule.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		979486118B3E90C08386079D57962701 /* SnapKit */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SnapKit; path = SnapKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C82296D300BA119654713FF05F1186EF /* TabBarModule-TabBarModule */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "TabBarModule-TabBarModule"; path = TabBarModule.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		CCCB0970C770A49EA34AE2FA4A77001D /* ShoppingModule */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = ShoppingModule; path = ShoppingModule.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D07F3F711E3A12F9331FB5777DC9E0EC /* MineModule-MineModule */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "MineModule-MineModule"; path = MineModule.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		46EB2E000006F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00000730 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E000008D0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E000008F0 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000A40 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00000A60 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000AD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000C50 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00000C70 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000CE0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000E60 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00000E80 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000EF0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00001070 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00001090 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00001400 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00001420 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00001490 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00001610 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00001630 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E000017B0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E000017D0 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		46EB2E00000010 = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000130 /* Podfile */,
+				46EB2E00000090 /* Development Pods */,
+				46EB2E00000060 /* Frameworks */,
+				46EB2E00000080 /* Pods */,
+				46EB2E00000020 /* Products */,
+				46EB2E00000070 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		46EB2E00000020 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				17158177737B08B8B5E9635407818DC1 /* CommonTools */,
+				8E8B2FCED3E4874FFF76D34A38520FA9 /* DetailModule */,
+				7F979E940A42B5D83457514198E2780F /* HomeModule */,
+				78BF8284F9BDA14167F9B14C483F2472 /* HomeModule-HomeModule */,
+				40ACA0BDD337701503C30459A2CB1F73 /* MineModule */,
+				D07F3F711E3A12F9331FB5777DC9E0EC /* MineModule-MineModule */,
+				605436C880E4F441046ABFCBF0DD4AC4 /* Pods-ZYModule */,
+				CCCB0970C770A49EA34AE2FA4A77001D /* ShoppingModule */,
+				46DC4CC0AF0DCAABB6AB1168208D0F86 /* ShoppingModule-ShoppingModule */,
+				979486118B3E90C08386079D57962701 /* SnapKit */,
+				46D090DD57846BCFBB799965BA7D9686 /* TabBarModule */,
+				C82296D300BA119654713FF05F1186EF /* TabBarModule-TabBarModule */,
+				374E1B324AD94B35E75100AD4143A7EC /* ZYCore */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		46EB2E00000060 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000710 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		46EB2E00000070 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E000017E0 /* Pods-ZYModule */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		46EB2E00000080 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000100 /* SnapKit */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		46EB2E00000090 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E000000B0 /* CommonTools */,
+				46EB2E000000C0 /* DetailModule */,
+				46EB2E000000D0 /* HomeModule */,
+				46EB2E000000E0 /* MineModule */,
+				46EB2E000000F0 /* ShoppingModule */,
+				46EB2E00000110 /* TabBarModule */,
+				46EB2E00000120 /* ZYCore */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		46EB2E000000B0 /* CommonTools */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000140 /* BaseViewController.swift */,
+				46EB2E00000150 /* UIColor+ZY.swift */,
+				46EB2E00000160 /* UIView+ZY.swift */,
+				46EB2E00000170 /* ZYImage.swift */,
+				46EB2E00000180 /* ZYLog.swift */,
+				46EB2E00000190 /* ZYNavigationBar.swift */,
+				46EB2E000001A0 /* ZYScreen.swift */,
+				46EB2E000001B0 /* ZYTheme.swift */,
+				46EB2E000005A0 /* Pod */,
+				46EB2E000007C0 /* Support Files */,
+			);
+			name = CommonTools;
+			path = ../Modules/CommonTools;
+			sourceTree = "<group>";
+		};
+		46EB2E000000C0 /* DetailModule */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E000001C0 /* DetailModuleEntry.swift */,
+				46EB2E000001D0 /* DetailServiceImp.swift */,
+				46EB2E000001E0 /* DetailViewController.swift */,
+				46EB2E000005C0 /* Pod */,
+				46EB2E00000930 /* Support Files */,
+			);
+			name = DetailModule;
+			path = ../Modules/DetailModule;
+			sourceTree = "<group>";
+		};
+		46EB2E000000D0 /* HomeModule */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000560 /* Assets.xcassets */,
+				46EB2E000001F0 /* HomeModuleEntry.swift */,
+				46EB2E00000200 /* HomeServiceImp.swift */,
+				46EB2E00000210 /* HomeViewController.swift */,
+				46EB2E000005E0 /* Pod */,
+				46EB2E00000B00 /* Support Files */,
+			);
+			name = HomeModule;
+			path = ../Modules/HomeModule;
+			sourceTree = "<group>";
+		};
+		46EB2E000000E0 /* MineModule */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000570 /* Assets.xcassets */,
+				46EB2E00000220 /* MineModuleEntry.swift */,
+				46EB2E00000230 /* MineServiceImp.swift */,
+				46EB2E00000240 /* MineViewController.swift */,
+				46EB2E00000600 /* Pod */,
+				46EB2E00000D10 /* Support Files */,
+			);
+			name = MineModule;
+			path = ../Modules/MineModule;
+			sourceTree = "<group>";
+		};
+		46EB2E000000F0 /* ShoppingModule */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000580 /* Assets.xcassets */,
+				46EB2E00000250 /* ShoppingModuleEntry.swift */,
+				46EB2E00000260 /* ShoppingServiceImp.swift */,
+				46EB2E00000270 /* ShoppingViewController.swift */,
+				46EB2E00000620 /* Pod */,
+				46EB2E00000F20 /* Support Files */,
+			);
+			name = ShoppingModule;
+			path = ../Modules/ShoppingModule;
+			sourceTree = "<group>";
+		};
+		46EB2E00000100 /* SnapKit */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000280 /* Constraint.swift */,
+				46EB2E00000290 /* ConstraintAttributes.swift */,
+				46EB2E000002A0 /* ConstraintConfig.swift */,
+				46EB2E000002B0 /* ConstraintConstantTarget.swift */,
+				46EB2E000002C0 /* ConstraintDescription.swift */,
+				46EB2E000002D0 /* ConstraintDirectionalInsets.swift */,
+				46EB2E000002E0 /* ConstraintDirectionalInsetTarget.swift */,
+				46EB2E000002F0 /* ConstraintDSL.swift */,
+				46EB2E00000300 /* ConstraintInsets.swift */,
+				46EB2E00000310 /* ConstraintInsetTarget.swift */,
+				46EB2E00000320 /* ConstraintItem.swift */,
+				46EB2E00000340 /* ConstraintLayoutGuide.swift */,
+				46EB2E00000330 /* ConstraintLayoutGuide+Extensions.swift */,
+				46EB2E00000350 /* ConstraintLayoutGuideDSL.swift */,
+				46EB2E00000360 /* ConstraintLayoutSupport.swift */,
+				46EB2E00000370 /* ConstraintLayoutSupportDSL.swift */,
+				46EB2E00000380 /* ConstraintMaker.swift */,
+				46EB2E00000390 /* ConstraintMakerEditable.swift */,
+				46EB2E000003A0 /* ConstraintMakerExtendable.swift */,
+				46EB2E000003B0 /* ConstraintMakerFinalizable.swift */,
+				46EB2E000003C0 /* ConstraintMakerPrioritizable.swift */,
+				46EB2E000003E0 /* ConstraintMakerRelatable.swift */,
+				46EB2E000003D0 /* ConstraintMakerRelatable+Extensions.swift */,
+				46EB2E000003F0 /* ConstraintMultiplierTarget.swift */,
+				46EB2E00000400 /* ConstraintOffsetTarget.swift */,
+				46EB2E00000410 /* ConstraintPriority.swift */,
+				46EB2E00000420 /* ConstraintPriorityTarget.swift */,
+				46EB2E00000430 /* ConstraintRelatableTarget.swift */,
+				46EB2E00000440 /* ConstraintRelation.swift */,
+				46EB2E00000460 /* ConstraintView.swift */,
+				46EB2E00000450 /* ConstraintView+Extensions.swift */,
+				46EB2E00000470 /* ConstraintViewDSL.swift */,
+				46EB2E00000480 /* Debugging.swift */,
+				46EB2E00000490 /* LayoutConstraint.swift */,
+				46EB2E000004A0 /* LayoutConstraintItem.swift */,
+				46EB2E000004B0 /* Typealiases.swift */,
+				46EB2E000004C0 /* UILayoutSupport+Extensions.swift */,
+				46EB2E000012F0 /* Support Files */,
+			);
+			name = SnapKit;
+			path = SnapKit;
+			sourceTree = "<group>";
+		};
+		46EB2E00000110 /* TabBarModule */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000590 /* Assets.xcassets */,
+				46EB2E000004D0 /* MainTabBarController.swift */,
+				46EB2E000004E0 /* TabBarModuleEntry.swift */,
+				46EB2E000004F0 /* TabBarServiceImp.swift */,
+				46EB2E00000640 /* Pod */,
+				46EB2E000014C0 /* Support Files */,
+			);
+			name = TabBarModule;
+			path = ../Modules/TabBarModule;
+			sourceTree = "<group>";
+		};
+		46EB2E00000120 /* ZYCore */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000500 /* ZYCallback.swift */,
+				46EB2E00000510 /* ZYEventBus.swift */,
+				46EB2E00000520 /* ZYModuleRoute.swift */,
+				46EB2E00000530 /* ZYProtocols.swift */,
+				46EB2E00000540 /* ZYRouter.swift */,
+				46EB2E00000550 /* ZYServiceLocator.swift */,
+				46EB2E00000660 /* Pod */,
+				46EB2E000016A0 /* Support Files */,
+			);
+			name = ZYCore;
+			path = ../Modules/ZYCore;
+			sourceTree = "<group>";
+		};
+		46EB2E000005A0 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E000005B0 /* CommonTools.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		46EB2E000005C0 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E000005D0 /* DetailModule.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		46EB2E000005E0 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E000005F0 /* HomeModule.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		46EB2E00000600 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000610 /* MineModule.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		46EB2E00000620 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000630 /* ShoppingModule.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		46EB2E00000640 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000650 /* TabBarModule.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		46EB2E00000660 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000670 /* ZYCore.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		46EB2E00000710 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000720 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		46EB2E000007C0 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E000007F0 /* CommonTools.modulemap */,
+				46EB2E00000840 /* CommonTools-dummy.m */,
+				46EB2E00000820 /* CommonTools-Info.plist */,
+				46EB2E00000830 /* CommonTools-prefix.pch */,
+				46EB2E00000800 /* CommonTools-umbrella.h */,
+				46EB2E000007D0 /* CommonTools.debug.xcconfig */,
+				46EB2E000007E0 /* CommonTools.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../Pods/Target Support Files/CommonTools";
+			sourceTree = "<group>";
+		};
+		46EB2E00000930 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000960 /* DetailModule.modulemap */,
+				46EB2E000009B0 /* DetailModule-dummy.m */,
+				46EB2E00000990 /* DetailModule-Info.plist */,
+				46EB2E000009A0 /* DetailModule-prefix.pch */,
+				46EB2E00000970 /* DetailModule-umbrella.h */,
+				46EB2E00000940 /* DetailModule.debug.xcconfig */,
+				46EB2E00000950 /* DetailModule.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../Pods/Target Support Files/DetailModule";
+			sourceTree = "<group>";
+		};
+		46EB2E00000B00 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000B70 /* HomeModule.modulemap */,
+				46EB2E00000BC0 /* HomeModule-dummy.m */,
+				46EB2E00000BA0 /* HomeModule-Info.plist */,
+				46EB2E00000BB0 /* HomeModule-prefix.pch */,
+				46EB2E00000B80 /* HomeModule-umbrella.h */,
+				46EB2E00000B50 /* HomeModule.debug.xcconfig */,
+				46EB2E00000B60 /* HomeModule.release.xcconfig */,
+				46EB2E00000B10 /* ResourceBundle-HomeModule-HomeModule-Info.plist */,
+			);
+			name = "Support Files";
+			path = "../../Pods/Target Support Files/HomeModule";
+			sourceTree = "<group>";
+		};
+		46EB2E00000D10 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000D80 /* MineModule.modulemap */,
+				46EB2E00000DD0 /* MineModule-dummy.m */,
+				46EB2E00000DB0 /* MineModule-Info.plist */,
+				46EB2E00000DC0 /* MineModule-prefix.pch */,
+				46EB2E00000D90 /* MineModule-umbrella.h */,
+				46EB2E00000D60 /* MineModule.debug.xcconfig */,
+				46EB2E00000D70 /* MineModule.release.xcconfig */,
+				46EB2E00000D20 /* ResourceBundle-MineModule-MineModule-Info.plist */,
+			);
+			name = "Support Files";
+			path = "../../Pods/Target Support Files/MineModule";
+			sourceTree = "<group>";
+		};
+		46EB2E00000F20 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00000F30 /* ResourceBundle-ShoppingModule-ShoppingModule-Info.plist */,
+				46EB2E00000F90 /* ShoppingModule.modulemap */,
+				46EB2E00000FE0 /* ShoppingModule-dummy.m */,
+				46EB2E00000FC0 /* ShoppingModule-Info.plist */,
+				46EB2E00000FD0 /* ShoppingModule-prefix.pch */,
+				46EB2E00000FA0 /* ShoppingModule-umbrella.h */,
+				46EB2E00000F70 /* ShoppingModule.debug.xcconfig */,
+				46EB2E00000F80 /* ShoppingModule.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../Pods/Target Support Files/ShoppingModule";
+			sourceTree = "<group>";
+		};
+		46EB2E000012F0 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00001320 /* SnapKit.modulemap */,
+				46EB2E00001370 /* SnapKit-dummy.m */,
+				46EB2E00001350 /* SnapKit-Info.plist */,
+				46EB2E00001360 /* SnapKit-prefix.pch */,
+				46EB2E00001330 /* SnapKit-umbrella.h */,
+				46EB2E00001300 /* SnapKit.debug.xcconfig */,
+				46EB2E00001310 /* SnapKit.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/SnapKit";
+			sourceTree = "<group>";
+		};
+		46EB2E000014C0 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E000014D0 /* ResourceBundle-TabBarModule-TabBarModule-Info.plist */,
+				46EB2E00001530 /* TabBarModule.modulemap */,
+				46EB2E00001580 /* TabBarModule-dummy.m */,
+				46EB2E00001560 /* TabBarModule-Info.plist */,
+				46EB2E00001570 /* TabBarModule-prefix.pch */,
+				46EB2E00001540 /* TabBarModule-umbrella.h */,
+				46EB2E00001510 /* TabBarModule.debug.xcconfig */,
+				46EB2E00001520 /* TabBarModule.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../Pods/Target Support Files/TabBarModule";
+			sourceTree = "<group>";
+		};
+		46EB2E000016A0 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E000016D0 /* ZYCore.modulemap */,
+				46EB2E00001720 /* ZYCore-dummy.m */,
+				46EB2E00001700 /* ZYCore-Info.plist */,
+				46EB2E00001710 /* ZYCore-prefix.pch */,
+				46EB2E000016E0 /* ZYCore-umbrella.h */,
+				46EB2E000016B0 /* ZYCore.debug.xcconfig */,
+				46EB2E000016C0 /* ZYCore.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../Pods/Target Support Files/ZYCore";
+			sourceTree = "<group>";
+		};
+		46EB2E000017E0 /* Pods-ZYModule */ = {
+			isa = PBXGroup;
+			children = (
+				46EB2E00001820 /* Pods-ZYModule.modulemap */,
+				46EB2E00001870 /* Pods-ZYModule-acknowledgements.markdown */,
+				46EB2E00001860 /* Pods-ZYModule-acknowledgements.plist */,
+				46EB2E00001880 /* Pods-ZYModule-dummy.m */,
+				46EB2E00001850 /* Pods-ZYModule-frameworks.sh */,
+				46EB2E00001810 /* Pods-ZYModule-Info.plist */,
+				46EB2E00001830 /* Pods-ZYModule-umbrella.h */,
+				46EB2E00001800 /* Pods-ZYModule.debug.xcconfig */,
+				46EB2E000017F0 /* Pods-ZYModule.release.xcconfig */,
+			);
+			name = "Pods-ZYModule";
+			path = "Target Support Files/Pods-ZYModule";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		46EB2E000006D0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00000810 /* CommonTools-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E000008B0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00000980 /* DetailModule-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000A20 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00000B90 /* HomeModule-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000C30 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00000DA0 /* MineModule-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000E40 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00000FB0 /* ShoppingModule-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00001050 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00001340 /* SnapKit-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E000013E0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00001550 /* TabBarModule-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E000015F0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E000016F0 /* ZYCore-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00001790 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00001840 /* Pods-ZYModule-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		19622742EBA51E823D6DAE3F8CDBFAD4 /* SnapKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46EB2E00001010 /* Build configuration list for PBXNativeTarget "SnapKit" */;
+			buildPhases = (
+				46EB2E00001050 /* Headers */,
+				46EB2E00001060 /* Sources */,
+				46EB2E00001070 /* Frameworks */,
+				46EB2E00001080 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SnapKit;
+			productName = SnapKit;
+			productReference = 979486118B3E90C08386079D57962701 /* SnapKit */;
+			productType = "com.apple.product-type.framework";
+		};
+		2999C9F90C87424C5F77E0630BDCE21A /* TabBarModule */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46EB2E000013A0 /* Build configuration list for PBXNativeTarget "TabBarModule" */;
+			buildPhases = (
+				46EB2E000013E0 /* Headers */,
+				46EB2E000013F0 /* Sources */,
+				46EB2E00001400 /* Frameworks */,
+				46EB2E00001410 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				46EB2E00001B60 /* PBXTargetDependency */,
+				46EB2E00001B90 /* PBXTargetDependency */,
+			);
+			name = TabBarModule;
+			productName = TabBarModule;
+			productReference = 46D090DD57846BCFBB799965BA7D9686 /* TabBarModule */;
+			productType = "com.apple.product-type.framework";
+		};
+		3156339E6C80246E4770C7FC9453727E /* DetailModule */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46EB2E00000870 /* Build configuration list for PBXNativeTarget "DetailModule" */;
+			buildPhases = (
+				46EB2E000008B0 /* Headers */,
+				46EB2E000008C0 /* Sources */,
+				46EB2E000008D0 /* Frameworks */,
+				46EB2E000008E0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				46EB2E000019F0 /* PBXTargetDependency */,
+				46EB2E000019D0 /* PBXTargetDependency */,
+			);
+			name = DetailModule;
+			productName = DetailModule;
+			productReference = 8E8B2FCED3E4874FFF76D34A38520FA9 /* DetailModule */;
+			productType = "com.apple.product-type.framework";
+		};
+		582270DC73CBE7A2FC22D62FBB377940 /* TabBarModule-TabBarModule */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46EB2E00001440 /* Build configuration list for PBXNativeTarget "TabBarModule-TabBarModule" */;
+			buildPhases = (
+				46EB2E00001480 /* Sources */,
+				46EB2E00001490 /* Frameworks */,
+				46EB2E000014A0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "TabBarModule-TabBarModule";
+			productName = TabBarModule;
+			productReference = C82296D300BA119654713FF05F1186EF /* TabBarModule-TabBarModule */;
+			productType = "com.apple.product-type.bundle";
+		};
+		765490708A4D0F5F3050BB159ACC8C43 /* HomeModule */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46EB2E000009E0 /* Build configuration list for PBXNativeTarget "HomeModule" */;
+			buildPhases = (
+				46EB2E00000A20 /* Headers */,
+				46EB2E00000A30 /* Sources */,
+				46EB2E00000A40 /* Frameworks */,
+				46EB2E00000A50 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				46EB2E00001A60 /* PBXTargetDependency */,
+				46EB2E00001A10 /* PBXTargetDependency */,
+				46EB2E00001A40 /* PBXTargetDependency */,
+			);
+			name = HomeModule;
+			productName = HomeModule;
+			productReference = 7F979E940A42B5D83457514198E2780F /* HomeModule */;
+			productType = "com.apple.product-type.framework";
+		};
+		78084D3D002719EFA61A01F954F0A715 /* MineModule */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46EB2E00000BF0 /* Build configuration list for PBXNativeTarget "MineModule" */;
+			buildPhases = (
+				46EB2E00000C30 /* Headers */,
+				46EB2E00000C40 /* Sources */,
+				46EB2E00000C50 /* Frameworks */,
+				46EB2E00000C60 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				46EB2E00001AD0 /* PBXTargetDependency */,
+				46EB2E00001A80 /* PBXTargetDependency */,
+				46EB2E00001AB0 /* PBXTargetDependency */,
+			);
+			name = MineModule;
+			productName = MineModule;
+			productReference = 40ACA0BDD337701503C30459A2CB1F73 /* MineModule */;
+			productType = "com.apple.product-type.framework";
+		};
+		86FD99122D4D77ED56C995EDC05FA54F /* ShoppingModule */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46EB2E00000E00 /* Build configuration list for PBXNativeTarget "ShoppingModule" */;
+			buildPhases = (
+				46EB2E00000E40 /* Headers */,
+				46EB2E00000E50 /* Sources */,
+				46EB2E00000E60 /* Frameworks */,
+				46EB2E00000E70 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				46EB2E00001B40 /* PBXTargetDependency */,
+				46EB2E00001AF0 /* PBXTargetDependency */,
+				46EB2E00001B20 /* PBXTargetDependency */,
+			);
+			name = ShoppingModule;
+			productName = ShoppingModule;
+			productReference = CCCB0970C770A49EA34AE2FA4A77001D /* ShoppingModule */;
+			productType = "com.apple.product-type.framework";
+		};
+		87441E60D5811368F4CA2D9297B54C3B /* ZYCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46EB2E000015B0 /* Build configuration list for PBXNativeTarget "ZYCore" */;
+			buildPhases = (
+				46EB2E000015F0 /* Headers */,
+				46EB2E00001600 /* Sources */,
+				46EB2E00001610 /* Frameworks */,
+				46EB2E00001620 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZYCore;
+			productName = ZYCore;
+			productReference = 374E1B324AD94B35E75100AD4143A7EC /* ZYCore */;
+			productType = "com.apple.product-type.framework";
+		};
+		8C2D222D0ECA0D3F1A48F4448070D04F /* MineModule-MineModule */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46EB2E00000C90 /* Build configuration list for PBXNativeTarget "MineModule-MineModule" */;
+			buildPhases = (
+				46EB2E00000CD0 /* Sources */,
+				46EB2E00000CE0 /* Frameworks */,
+				46EB2E00000CF0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "MineModule-MineModule";
+			productName = MineModule;
+			productReference = D07F3F711E3A12F9331FB5777DC9E0EC /* MineModule-MineModule */;
+			productType = "com.apple.product-type.bundle";
+		};
+		8FECE641575B5B82151885C03EE43094 /* ShoppingModule-ShoppingModule */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46EB2E00000EA0 /* Build configuration list for PBXNativeTarget "ShoppingModule-ShoppingModule" */;
+			buildPhases = (
+				46EB2E00000EE0 /* Sources */,
+				46EB2E00000EF0 /* Frameworks */,
+				46EB2E00000F00 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ShoppingModule-ShoppingModule";
+			productName = ShoppingModule;
+			productReference = 46DC4CC0AF0DCAABB6AB1168208D0F86 /* ShoppingModule-ShoppingModule */;
+			productType = "com.apple.product-type.bundle";
+		};
+		99C59797E713A38A712C5FD54F14DD14 /* HomeModule-HomeModule */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46EB2E00000A80 /* Build configuration list for PBXNativeTarget "HomeModule-HomeModule" */;
+			buildPhases = (
+				46EB2E00000AC0 /* Sources */,
+				46EB2E00000AD0 /* Frameworks */,
+				46EB2E00000AE0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "HomeModule-HomeModule";
+			productName = HomeModule;
+			productReference = 78BF8284F9BDA14167F9B14C483F2472 /* HomeModule-HomeModule */;
+			productType = "com.apple.product-type.bundle";
+		};
+		F1B7A5FDB097065CF8AD12CF7ADA4875 /* Pods-ZYModule */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46EB2E00001750 /* Build configuration list for PBXNativeTarget "Pods-ZYModule" */;
+			buildPhases = (
+				46EB2E00001790 /* Headers */,
+				46EB2E000017A0 /* Sources */,
+				46EB2E000017B0 /* Frameworks */,
+				46EB2E000017C0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				46EB2E000018B0 /* PBXTargetDependency */,
+				46EB2E000018D0 /* PBXTargetDependency */,
+				46EB2E000018F0 /* PBXTargetDependency */,
+				46EB2E00001910 /* PBXTargetDependency */,
+				46EB2E00001930 /* PBXTargetDependency */,
+				46EB2E00001950 /* PBXTargetDependency */,
+				46EB2E00001970 /* PBXTargetDependency */,
+				46EB2E00001990 /* PBXTargetDependency */,
+			);
+			name = "Pods-ZYModule";
+			productName = Pods_ZYModule;
+			productReference = 605436C880E4F441046ABFCBF0DD4AC4 /* Pods-ZYModule */;
+			productType = "com.apple.product-type.framework";
+		};
+		FC35182F040039B1E7AAE9F043C6F14C /* CommonTools */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46EB2E00000690 /* Build configuration list for PBXNativeTarget "CommonTools" */;
+			buildPhases = (
+				46EB2E000006D0 /* Headers */,
+				46EB2E000006E0 /* Sources */,
+				46EB2E000006F0 /* Frameworks */,
+				46EB2E00000700 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				46EB2E000019B0 /* PBXTargetDependency */,
+			);
+			name = CommonTools;
+			productName = CommonTools;
+			productReference = 17158177737B08B8B5E9635407818DC1 /* CommonTools */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46EB2E00000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 46EB2E00000030 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 46EB2E00000010;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 46EB2E00000020 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FC35182F040039B1E7AAE9F043C6F14C /* CommonTools */,
+				3156339E6C80246E4770C7FC9453727E /* DetailModule */,
+				765490708A4D0F5F3050BB159ACC8C43 /* HomeModule */,
+				99C59797E713A38A712C5FD54F14DD14 /* HomeModule-HomeModule */,
+				78084D3D002719EFA61A01F954F0A715 /* MineModule */,
+				8C2D222D0ECA0D3F1A48F4448070D04F /* MineModule-MineModule */,
+				F1B7A5FDB097065CF8AD12CF7ADA4875 /* Pods-ZYModule */,
+				86FD99122D4D77ED56C995EDC05FA54F /* ShoppingModule */,
+				8FECE641575B5B82151885C03EE43094 /* ShoppingModule-ShoppingModule */,
+				19622742EBA51E823D6DAE3F8CDBFAD4 /* SnapKit */,
+				2999C9F90C87424C5F77E0630BDCE21A /* TabBarModule */,
+				582270DC73CBE7A2FC22D62FBB377940 /* TabBarModule-TabBarModule */,
+				87441E60D5811368F4CA2D9297B54C3B /* ZYCore */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		46EB2E00000700 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E000008E0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000A50 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00001A20 /* HomeModule-HomeModule in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000AE0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00000AF0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000C60 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00001A90 /* MineModule-MineModule in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000CF0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00000D00 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000E70 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00001B00 /* ShoppingModule-ShoppingModule in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000F00 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00000F10 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00001080 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00001410 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00001B70 /* TabBarModule-TabBarModule in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E000014A0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E000014B0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00001620 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E000017C0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		46EB2E000006E0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00000740 /* BaseViewController.swift in Sources */,
+				46EB2E00000850 /* CommonTools-dummy.m in Sources */,
+				46EB2E00000750 /* UIColor+ZY.swift in Sources */,
+				46EB2E00000760 /* UIView+ZY.swift in Sources */,
+				46EB2E00000770 /* ZYImage.swift in Sources */,
+				46EB2E00000780 /* ZYLog.swift in Sources */,
+				46EB2E00000790 /* ZYNavigationBar.swift in Sources */,
+				46EB2E000007A0 /* ZYScreen.swift in Sources */,
+				46EB2E000007B0 /* ZYTheme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E000008C0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E000009C0 /* DetailModule-dummy.m in Sources */,
+				46EB2E00000900 /* DetailModuleEntry.swift in Sources */,
+				46EB2E00000910 /* DetailServiceImp.swift in Sources */,
+				46EB2E00000920 /* DetailViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000A30 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00000BD0 /* HomeModule-dummy.m in Sources */,
+				46EB2E00000B20 /* HomeModuleEntry.swift in Sources */,
+				46EB2E00000B30 /* HomeServiceImp.swift in Sources */,
+				46EB2E00000B40 /* HomeViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000AC0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000C40 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00000DE0 /* MineModule-dummy.m in Sources */,
+				46EB2E00000D30 /* MineModuleEntry.swift in Sources */,
+				46EB2E00000D40 /* MineServiceImp.swift in Sources */,
+				46EB2E00000D50 /* MineViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000CD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000E50 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00000FF0 /* ShoppingModule-dummy.m in Sources */,
+				46EB2E00000F40 /* ShoppingModuleEntry.swift in Sources */,
+				46EB2E00000F50 /* ShoppingServiceImp.swift in Sources */,
+				46EB2E00000F60 /* ShoppingViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00000EE0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00001060 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E000010A0 /* Constraint.swift in Sources */,
+				46EB2E000010B0 /* ConstraintAttributes.swift in Sources */,
+				46EB2E000010C0 /* ConstraintConfig.swift in Sources */,
+				46EB2E000010D0 /* ConstraintConstantTarget.swift in Sources */,
+				46EB2E000010E0 /* ConstraintDescription.swift in Sources */,
+				46EB2E000010F0 /* ConstraintDirectionalInsets.swift in Sources */,
+				46EB2E00001100 /* ConstraintDirectionalInsetTarget.swift in Sources */,
+				46EB2E00001110 /* ConstraintDSL.swift in Sources */,
+				46EB2E00001120 /* ConstraintInsets.swift in Sources */,
+				46EB2E00001130 /* ConstraintInsetTarget.swift in Sources */,
+				46EB2E00001140 /* ConstraintItem.swift in Sources */,
+				46EB2E00001160 /* ConstraintLayoutGuide.swift in Sources */,
+				46EB2E00001150 /* ConstraintLayoutGuide+Extensions.swift in Sources */,
+				46EB2E00001170 /* ConstraintLayoutGuideDSL.swift in Sources */,
+				46EB2E00001180 /* ConstraintLayoutSupport.swift in Sources */,
+				46EB2E00001190 /* ConstraintLayoutSupportDSL.swift in Sources */,
+				46EB2E000011A0 /* ConstraintMaker.swift in Sources */,
+				46EB2E000011B0 /* ConstraintMakerEditable.swift in Sources */,
+				46EB2E000011C0 /* ConstraintMakerExtendable.swift in Sources */,
+				46EB2E000011D0 /* ConstraintMakerFinalizable.swift in Sources */,
+				46EB2E000011E0 /* ConstraintMakerPrioritizable.swift in Sources */,
+				46EB2E00001200 /* ConstraintMakerRelatable.swift in Sources */,
+				46EB2E000011F0 /* ConstraintMakerRelatable+Extensions.swift in Sources */,
+				46EB2E00001210 /* ConstraintMultiplierTarget.swift in Sources */,
+				46EB2E00001220 /* ConstraintOffsetTarget.swift in Sources */,
+				46EB2E00001230 /* ConstraintPriority.swift in Sources */,
+				46EB2E00001240 /* ConstraintPriorityTarget.swift in Sources */,
+				46EB2E00001250 /* ConstraintRelatableTarget.swift in Sources */,
+				46EB2E00001260 /* ConstraintRelation.swift in Sources */,
+				46EB2E00001280 /* ConstraintView.swift in Sources */,
+				46EB2E00001270 /* ConstraintView+Extensions.swift in Sources */,
+				46EB2E00001290 /* ConstraintViewDSL.swift in Sources */,
+				46EB2E000012A0 /* Debugging.swift in Sources */,
+				46EB2E000012B0 /* LayoutConstraint.swift in Sources */,
+				46EB2E000012C0 /* LayoutConstraintItem.swift in Sources */,
+				46EB2E00001380 /* SnapKit-dummy.m in Sources */,
+				46EB2E000012D0 /* Typealiases.swift in Sources */,
+				46EB2E000012E0 /* UILayoutSupport+Extensions.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E000013F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E000014E0 /* MainTabBarController.swift in Sources */,
+				46EB2E00001590 /* TabBarModule-dummy.m in Sources */,
+				46EB2E000014F0 /* TabBarModuleEntry.swift in Sources */,
+				46EB2E00001500 /* TabBarServiceImp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00001480 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E00001600 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00001640 /* ZYCallback.swift in Sources */,
+				46EB2E00001730 /* ZYCore-dummy.m in Sources */,
+				46EB2E00001650 /* ZYEventBus.swift in Sources */,
+				46EB2E00001660 /* ZYModuleRoute.swift in Sources */,
+				46EB2E00001670 /* ZYProtocols.swift in Sources */,
+				46EB2E00001680 /* ZYRouter.swift in Sources */,
+				46EB2E00001690 /* ZYServiceLocator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46EB2E000017A0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46EB2E00001890 /* Pods-ZYModule-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		46EB2E000018B0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CommonTools;
+			target = FC35182F040039B1E7AAE9F043C6F14C /* CommonTools */;
+			targetProxy = 46EB2E000018A0 /* PBXContainerItemProxy */;
+		};
+		46EB2E000018D0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = DetailModule;
+			target = 3156339E6C80246E4770C7FC9453727E /* DetailModule */;
+			targetProxy = 46EB2E000018C0 /* PBXContainerItemProxy */;
+		};
+		46EB2E000018F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = HomeModule;
+			target = 765490708A4D0F5F3050BB159ACC8C43 /* HomeModule */;
+			targetProxy = 46EB2E000018E0 /* PBXContainerItemProxy */;
+		};
+		46EB2E00001910 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MineModule;
+			target = 78084D3D002719EFA61A01F954F0A715 /* MineModule */;
+			targetProxy = 46EB2E00001900 /* PBXContainerItemProxy */;
+		};
+		46EB2E00001930 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ShoppingModule;
+			target = 86FD99122D4D77ED56C995EDC05FA54F /* ShoppingModule */;
+			targetProxy = 46EB2E00001920 /* PBXContainerItemProxy */;
+		};
+		46EB2E00001950 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SnapKit;
+			target = 19622742EBA51E823D6DAE3F8CDBFAD4 /* SnapKit */;
+			targetProxy = 46EB2E00001940 /* PBXContainerItemProxy */;
+		};
+		46EB2E00001970 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = TabBarModule;
+			target = 2999C9F90C87424C5F77E0630BDCE21A /* TabBarModule */;
+			targetProxy = 46EB2E00001960 /* PBXContainerItemProxy */;
+		};
+		46EB2E00001990 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ZYCore;
+			target = 87441E60D5811368F4CA2D9297B54C3B /* ZYCore */;
+			targetProxy = 46EB2E00001980 /* PBXContainerItemProxy */;
+		};
+		46EB2E000019B0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SnapKit;
+			target = 19622742EBA51E823D6DAE3F8CDBFAD4 /* SnapKit */;
+			targetProxy = 46EB2E000019A0 /* PBXContainerItemProxy */;
+		};
+		46EB2E000019D0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ZYCore;
+			target = 87441E60D5811368F4CA2D9297B54C3B /* ZYCore */;
+			targetProxy = 46EB2E000019C0 /* PBXContainerItemProxy */;
+		};
+		46EB2E000019F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CommonTools;
+			target = FC35182F040039B1E7AAE9F043C6F14C /* CommonTools */;
+			targetProxy = 46EB2E000019E0 /* PBXContainerItemProxy */;
+		};
+		46EB2E00001A10 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "HomeModule-HomeModule";
+			target = 99C59797E713A38A712C5FD54F14DD14 /* HomeModule-HomeModule */;
+			targetProxy = 46EB2E00001A00 /* PBXContainerItemProxy */;
+		};
+		46EB2E00001A40 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ZYCore;
+			target = 87441E60D5811368F4CA2D9297B54C3B /* ZYCore */;
+			targetProxy = 46EB2E00001A30 /* PBXContainerItemProxy */;
+		};
+		46EB2E00001A60 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CommonTools;
+			target = FC35182F040039B1E7AAE9F043C6F14C /* CommonTools */;
+			targetProxy = 46EB2E00001A50 /* PBXContainerItemProxy */;
+		};
+		46EB2E00001A80 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "MineModule-MineModule";
+			target = 8C2D222D0ECA0D3F1A48F4448070D04F /* MineModule-MineModule */;
+			targetProxy = 46EB2E00001A70 /* PBXContainerItemProxy */;
+		};
+		46EB2E00001AB0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ZYCore;
+			target = 87441E60D5811368F4CA2D9297B54C3B /* ZYCore */;
+			targetProxy = 46EB2E00001AA0 /* PBXContainerItemProxy */;
+		};
+		46EB2E00001AD0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CommonTools;
+			target = FC35182F040039B1E7AAE9F043C6F14C /* CommonTools */;
+			targetProxy = 46EB2E00001AC0 /* PBXContainerItemProxy */;
+		};
+		46EB2E00001AF0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "ShoppingModule-ShoppingModule";
+			target = 8FECE641575B5B82151885C03EE43094 /* ShoppingModule-ShoppingModule */;
+			targetProxy = 46EB2E00001AE0 /* PBXContainerItemProxy */;
+		};
+		46EB2E00001B20 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ZYCore;
+			target = 87441E60D5811368F4CA2D9297B54C3B /* ZYCore */;
+			targetProxy = 46EB2E00001B10 /* PBXContainerItemProxy */;
+		};
+		46EB2E00001B40 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CommonTools;
+			target = FC35182F040039B1E7AAE9F043C6F14C /* CommonTools */;
+			targetProxy = 46EB2E00001B30 /* PBXContainerItemProxy */;
+		};
+		46EB2E00001B60 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "TabBarModule-TabBarModule";
+			target = 582270DC73CBE7A2FC22D62FBB377940 /* TabBarModule-TabBarModule */;
+			targetProxy = 46EB2E00001B50 /* PBXContainerItemProxy */;
+		};
+		46EB2E00001B90 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ZYCore;
+			target = 87441E60D5811368F4CA2D9297B54C3B /* ZYCore */;
+			targetProxy = 46EB2E00001B80 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		46EB2E00000040 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		46EB2E00000050 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		46EB2E000006A0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E000007E0 /* CommonTools.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/CommonTools/CommonTools-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/CommonTools/CommonTools-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/CommonTools/CommonTools.modulemap";
+				PRODUCT_MODULE_NAME = CommonTools;
+				PRODUCT_NAME = CommonTools;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		46EB2E000006B0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E000007D0 /* CommonTools.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/CommonTools/CommonTools-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/CommonTools/CommonTools-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/CommonTools/CommonTools.modulemap";
+				PRODUCT_MODULE_NAME = CommonTools;
+				PRODUCT_NAME = CommonTools;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		46EB2E00000880 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00000950 /* DetailModule.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/DetailModule/DetailModule-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/DetailModule/DetailModule-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/DetailModule/DetailModule.modulemap";
+				PRODUCT_MODULE_NAME = DetailModule;
+				PRODUCT_NAME = DetailModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		46EB2E00000890 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00000940 /* DetailModule.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/DetailModule/DetailModule-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/DetailModule/DetailModule-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/DetailModule/DetailModule.modulemap";
+				PRODUCT_MODULE_NAME = DetailModule;
+				PRODUCT_NAME = DetailModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		46EB2E000009F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00000B60 /* HomeModule.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/HomeModule/HomeModule-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/HomeModule/HomeModule-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/HomeModule/HomeModule.modulemap";
+				PRODUCT_MODULE_NAME = HomeModule;
+				PRODUCT_NAME = HomeModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		46EB2E00000A00 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00000B50 /* HomeModule.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/HomeModule/HomeModule-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/HomeModule/HomeModule-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/HomeModule/HomeModule.modulemap";
+				PRODUCT_MODULE_NAME = HomeModule;
+				PRODUCT_NAME = HomeModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		46EB2E00000A90 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00000B60 /* HomeModule.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/HomeModule";
+				IBSC_MODULE = HomeModule;
+				INFOPLIST_FILE = "Target Support Files/HomeModule/ResourceBundle-HomeModule-HomeModule-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = HomeModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		46EB2E00000AA0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00000B50 /* HomeModule.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/HomeModule";
+				IBSC_MODULE = HomeModule;
+				INFOPLIST_FILE = "Target Support Files/HomeModule/ResourceBundle-HomeModule-HomeModule-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = HomeModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		46EB2E00000C00 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00000D70 /* MineModule.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/MineModule/MineModule-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/MineModule/MineModule-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MineModule/MineModule.modulemap";
+				PRODUCT_MODULE_NAME = MineModule;
+				PRODUCT_NAME = MineModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		46EB2E00000C10 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00000D60 /* MineModule.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/MineModule/MineModule-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/MineModule/MineModule-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MineModule/MineModule.modulemap";
+				PRODUCT_MODULE_NAME = MineModule;
+				PRODUCT_NAME = MineModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		46EB2E00000CA0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00000D70 /* MineModule.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/MineModule";
+				IBSC_MODULE = MineModule;
+				INFOPLIST_FILE = "Target Support Files/MineModule/ResourceBundle-MineModule-MineModule-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = MineModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		46EB2E00000CB0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00000D60 /* MineModule.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/MineModule";
+				IBSC_MODULE = MineModule;
+				INFOPLIST_FILE = "Target Support Files/MineModule/ResourceBundle-MineModule-MineModule-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = MineModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		46EB2E00000E10 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00000F80 /* ShoppingModule.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/ShoppingModule/ShoppingModule-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/ShoppingModule/ShoppingModule-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/ShoppingModule/ShoppingModule.modulemap";
+				PRODUCT_MODULE_NAME = ShoppingModule;
+				PRODUCT_NAME = ShoppingModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		46EB2E00000E20 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00000F70 /* ShoppingModule.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/ShoppingModule/ShoppingModule-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/ShoppingModule/ShoppingModule-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/ShoppingModule/ShoppingModule.modulemap";
+				PRODUCT_MODULE_NAME = ShoppingModule;
+				PRODUCT_NAME = ShoppingModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		46EB2E00000EB0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00000F80 /* ShoppingModule.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/ShoppingModule";
+				IBSC_MODULE = ShoppingModule;
+				INFOPLIST_FILE = "Target Support Files/ShoppingModule/ResourceBundle-ShoppingModule-ShoppingModule-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = ShoppingModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		46EB2E00000EC0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00000F70 /* ShoppingModule.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/ShoppingModule";
+				IBSC_MODULE = ShoppingModule;
+				INFOPLIST_FILE = "Target Support Files/ShoppingModule/ResourceBundle-ShoppingModule-ShoppingModule-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = ShoppingModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		46EB2E00001020 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00001310 /* SnapKit.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/SnapKit/SnapKit-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/SnapKit/SnapKit-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/SnapKit/SnapKit.modulemap";
+				PRODUCT_MODULE_NAME = SnapKit;
+				PRODUCT_NAME = SnapKit;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		46EB2E00001030 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00001300 /* SnapKit.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/SnapKit/SnapKit-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/SnapKit/SnapKit-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/SnapKit/SnapKit.modulemap";
+				PRODUCT_MODULE_NAME = SnapKit;
+				PRODUCT_NAME = SnapKit;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		46EB2E000013B0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00001520 /* TabBarModule.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/TabBarModule/TabBarModule-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/TabBarModule/TabBarModule-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/TabBarModule/TabBarModule.modulemap";
+				PRODUCT_MODULE_NAME = TabBarModule;
+				PRODUCT_NAME = TabBarModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		46EB2E000013C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00001510 /* TabBarModule.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/TabBarModule/TabBarModule-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/TabBarModule/TabBarModule-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/TabBarModule/TabBarModule.modulemap";
+				PRODUCT_MODULE_NAME = TabBarModule;
+				PRODUCT_NAME = TabBarModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		46EB2E00001450 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00001520 /* TabBarModule.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/TabBarModule";
+				IBSC_MODULE = TabBarModule;
+				INFOPLIST_FILE = "Target Support Files/TabBarModule/ResourceBundle-TabBarModule-TabBarModule-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = TabBarModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		46EB2E00001460 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00001510 /* TabBarModule.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/TabBarModule";
+				IBSC_MODULE = TabBarModule;
+				INFOPLIST_FILE = "Target Support Files/TabBarModule/ResourceBundle-TabBarModule-TabBarModule-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = TabBarModule;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		46EB2E000015C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E000016C0 /* ZYCore.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/ZYCore/ZYCore-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/ZYCore/ZYCore-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/ZYCore/ZYCore.modulemap";
+				PRODUCT_MODULE_NAME = ZYCore;
+				PRODUCT_NAME = ZYCore;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		46EB2E000015D0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E000016B0 /* ZYCore.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/ZYCore/ZYCore-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/ZYCore/ZYCore-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/ZYCore/ZYCore.modulemap";
+				PRODUCT_MODULE_NAME = ZYCore;
+				PRODUCT_NAME = ZYCore;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		46EB2E00001760 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E000017F0 /* Pods-ZYModule.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-ZYModule/Pods-ZYModule-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-ZYModule/Pods-ZYModule.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		46EB2E00001770 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46EB2E00001800 /* Pods-ZYModule.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-ZYModule/Pods-ZYModule-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-ZYModule/Pods-ZYModule.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		46EB2E00000030 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46EB2E00000040 /* Debug */,
+				46EB2E00000050 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		46EB2E00000690 /* Build configuration list for PBXNativeTarget "CommonTools" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46EB2E000006B0 /* Debug */,
+				46EB2E000006A0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		46EB2E00000870 /* Build configuration list for PBXNativeTarget "DetailModule" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46EB2E00000890 /* Debug */,
+				46EB2E00000880 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		46EB2E000009E0 /* Build configuration list for PBXNativeTarget "HomeModule" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46EB2E00000A00 /* Debug */,
+				46EB2E000009F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		46EB2E00000A80 /* Build configuration list for PBXNativeTarget "HomeModule-HomeModule" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46EB2E00000AA0 /* Debug */,
+				46EB2E00000A90 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		46EB2E00000BF0 /* Build configuration list for PBXNativeTarget "MineModule" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46EB2E00000C10 /* Debug */,
+				46EB2E00000C00 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		46EB2E00000C90 /* Build configuration list for PBXNativeTarget "MineModule-MineModule" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46EB2E00000CB0 /* Debug */,
+				46EB2E00000CA0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		46EB2E00000E00 /* Build configuration list for PBXNativeTarget "ShoppingModule" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46EB2E00000E20 /* Debug */,
+				46EB2E00000E10 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		46EB2E00000EA0 /* Build configuration list for PBXNativeTarget "ShoppingModule-ShoppingModule" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46EB2E00000EC0 /* Debug */,
+				46EB2E00000EB0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		46EB2E00001010 /* Build configuration list for PBXNativeTarget "SnapKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46EB2E00001030 /* Debug */,
+				46EB2E00001020 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		46EB2E000013A0 /* Build configuration list for PBXNativeTarget "TabBarModule" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46EB2E000013C0 /* Debug */,
+				46EB2E000013B0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		46EB2E00001440 /* Build configuration list for PBXNativeTarget "TabBarModule-TabBarModule" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46EB2E00001460 /* Debug */,
+				46EB2E00001450 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		46EB2E000015B0 /* Build configuration list for PBXNativeTarget "ZYCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46EB2E000015D0 /* Debug */,
+				46EB2E000015C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		46EB2E00001750 /* Build configuration list for PBXNativeTarget "Pods-ZYModule" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46EB2E00001770 /* Debug */,
+				46EB2E00001760 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46EB2E00000000 /* Project object */;
+}
