@@ -45,30 +45,107 @@ public final class ZYRouter {
 
     // MARK: - 调用
 
-    /// 打开某个路由，可携带参数。
+    /// 跳转方式
+    public enum NavigateMode {
+        case push      // 通过导航控制器 push
+        case present   // modal 弹出
+        case auto      // 自动选择：有导航控制器就 push，否则 present
+    }
+
+    /// 直接跳转到指定路由的页面
+    /// - Parameters:
+    ///   - url: 路由地址
+    ///   - params: 传递的参数
+    ///   - mode: 跳转方式，默认 auto
+    ///   - animated: 是否需要动画，默认 true
+    ///   - completion: 跳转完成回调
     @discardableResult
-    public func open(_ url: String, params: [String: Any] = [:]) -> Any? {
+    public func open(
+        _ url: String,
+        params: [String: Any] = [:],
+        mode: NavigateMode = .auto,
+        animated: Bool = true,
+        completion: (() -> Void)? = nil
+    ) -> Any? {
+        guard let vc = viewController(for: url, params: params) else {
+            assertionFailure("[ZYRouter] 无法获取目标控制器: \(url)")
+            return nil
+        }
+
+        guard let topVC = currentTopViewController() else {
+            assertionFailure("[ZYRouter] 无法获取当前控制器")
+            return nil
+        }
+
+        switch mode {
+        case .push:
+            if let nav = topVC.navigationController {
+                nav.pushViewController(vc, animated: animated)
+                completion?()
+            } else {
+                topVC.present(vc, animated: animated, completion: completion)
+            }
+
+        case .present:
+            let nav = UINavigationController(rootViewController: vc)
+            topVC.present(nav, animated: animated, completion: completion)
+
+        case .auto:
+            if let nav = topVC.navigationController {
+                nav.pushViewController(vc, animated: animated)
+                completion?()
+            } else {
+                let nav = UINavigationController(rootViewController: vc)
+                topVC.present(nav, animated: animated, completion: completion)
+            }
+        }
+
+        return vc
+    }
+
+    /// 通过路由获取视图控制器
+    /// - Parameters:
+    ///   - url: 路由地址
+    ///   - params: 传递的参数
+    /// - Returns: 目标视图控制器
+    public func viewController(for url: String, params: [String: Any] = [:]) -> UIViewController? {
         guard let handler = handler(for: url) else {
             assertionFailure("[ZYRouter] 未注册的路由: \(url)")
             return nil
         }
-        // 合并 URL query 参数与显式传入参数，显式参数优先
         var merged = queryParameters(from: url)
         merged.merge(params) { current, _ in current }
-        return handler(merged)
+        return handler(merged) as? UIViewController
     }
 
-    /// 便捷方法：通过路由取一个视图控制器（用于容器装配，如 TabBar）。
-    /// params里面可以放一些需要传递的参数，或者回调的类型，代理或者闭包都可以
-    /// e.g
-    /*params: [
-        "data": "你好，我是首页传来的数据！",
-        "delegate": self,
-        "callback": ZYCallback { [weak self] value in
+    /// 获取当前最顶层的视图控制器
+    private func currentTopViewController() -> UIViewController? {
+        guard let window = UIApplication.shared.connectedScenes
+            .compactMap({ $0 as? UIWindowScene })
+            .flatMap({ $0.windows })
+            .first(where: { $0.isKeyWindow }),
+              var topVC = window.rootViewController else {
+            return nil
         }
-    ]*/
-    public func viewController(for url: String, params: [String: Any] = [:]) -> UIViewController? {
-        return open(url, params: params) as? UIViewController
+
+        while let presented = topVC.presentedViewController {
+            topVC = presented
+        }
+
+        if let tabBar = topVC as? UITabBarController,
+           let selectedVC = tabBar.selectedViewController {
+            topVC = selectedVC
+        }
+
+        if let nav = topVC as? UINavigationController {
+            topVC = nav.topViewController ?? nav
+        }
+
+        while let presented = topVC.presentedViewController {
+            topVC = presented
+        }
+
+        return topVC
     }
 
     // MARK: - 内部工具
@@ -102,3 +179,5 @@ public final class ZYRouter {
         return result
     }
 }
+
+
